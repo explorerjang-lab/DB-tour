@@ -1,0 +1,6 @@
+{
+  "name": "TRIP COMPASS",
+  "description": "여행의 시작점에서 새로운 여행지를 발견하다 — 선호 관광유형과 희망 추가 방문지 수로 최소 직선 탐색 반경을 역산하고 여행 기준점을 비교하는 TiDB Cloud 연동 웹서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
