@@ -1,0 +1,16 @@
+**/.env*
+!**/.env.example
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+**/.git/
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.mwb.bak
+.DS_Store
+Thumbs.db
+__pycache__/
