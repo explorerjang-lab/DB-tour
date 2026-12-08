@@ -54,6 +54,7 @@ SELF JOIN과 거리 계산 VIEW, WHERE, GROUP BY, COUNT, ROW_NUMBER 등으로 �
 | `data/` | 수집 Python 스크립트, 원본 JSON, 정제 CSV |
 | `docs/` | 실제 ERD, 테이블 정의서, 최종 요구사항 |
 | `web/` | React + Node.js/Express + mysql2 웹앱 소스 및 API SQL |
+| `report/` | [최종 보고서](report/TRIP_COMPASS_Report.pdf) · [발표 자료](report/TRIP_COMPASS_Presentation.pptx) |
 
 ## 재현 방법
 
