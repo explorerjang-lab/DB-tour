@@ -12,7 +12,7 @@ Google AI Studio에서 내보낸 소스입니다. React, Vite, Express, mysql2�
 - `TIDB_PORT`: 포트(기본 4000)
 - `TIDB_USER`: 조회 전용 사용자
 - `TIDB_PASSWORD`: 해당 사용자 비밀번호
-- `TIDB_DATABASE`: trip_compass
+- `TIDB_DATABASE`: trip_compass_expand_20261209 (확대 버전)
 
 `npm run dev`로 개발 서버를 시작합니다(기본 포트 3000). `npm run lint`와 `npm run build`로 타입 검사 및 빌드를 실행합니다. 서버는 TLS 검증과 매개변수 바인딩을 사용합니다. 공개 서비스의 기존 자격증명을 요구하거나 공유하지 않습니다.
 

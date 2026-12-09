@@ -219,10 +219,13 @@ export function RecommendAnchorsView({
       )}
 
       {data && (
-        <section className="space-y-4">
+        <section className={`space-y-4 transition-opacity ${loading ? 'opacity-65' : 'opacity-100'}`}>
           <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
             <h2 className="text-base font-semibold text-[#17221D]">
               {data.region} 추천 시작점 TOP {data.recommendations.length}
+              {loading && (
+                <span className="ml-2 text-xs font-normal text-[#0E6F68]">불러오는 중...</span>
+              )}
             </h2>
             <p className="text-xs text-[#6B756F]">
               유형: {data.type} · 추가 {data.requestedCount}곳 확보 기준 (직선거리)

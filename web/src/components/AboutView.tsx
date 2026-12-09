@@ -93,7 +93,7 @@ export function AboutView({
 
           <div className="grid grid-cols-1 gap-1 px-5 py-4 sm:grid-cols-[160px_1fr]">
             <dt className="font-semibold text-[#17221D]">수집 기준일</dt>
-            <dd className="font-mono-num text-[#45524C]">2026-12-07</dd>
+            <dd className="text-[#45524C]">2026년 12월 7일 · 9일</dd>
           </div>
 
           <div className="grid grid-cols-1 gap-1 px-5 py-4 sm:grid-cols-[160px_1fr]">
